@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+data/sensor_data.csv
+ai/model.pkl
+.streamlit/
